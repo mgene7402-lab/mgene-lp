@@ -19,8 +19,6 @@
 * { margin:0; padding:0; box-sizing:border-box; }
 html { scroll-behavior:smooth; }
 body { font-family:'Noto Sans JP',sans-serif; background:var(--cream); color:var(--brown); line-height:1.8; overflow-x:hidden; }
-
-/* HERO */
 .hero { min-height:100vh; background:var(--rose-pale); display:flex; flex-direction:column; align-items:center; justify-content:center; padding:80px 24px 60px; position:relative; overflow:hidden; }
 .deco { position:absolute; border-radius:50%; background:var(--rose-light); opacity:.22; pointer-events:none; }
 .deco.a { width:480px; height:480px; top:-140px; right:-120px; }
@@ -37,21 +35,15 @@ body { font-family:'Noto Sans JP',sans-serif; background:var(--cream); color:var
 .date-next { font-size:10px; color:var(--rose-mid); margin-top:10px; letter-spacing:1px; }
 .btn-rose { display:inline-block; background:var(--rose); color:#fff; font-size:14px; font-weight:500; padding:16px 44px; border-radius:100px; text-decoration:none; letter-spacing:1px; box-shadow:0 6px 24px rgba(196,120,128,.3); transition:background .3s,transform .2s; }
 .btn-rose:hover { background:var(--rose-dark); transform:translateY(-2px); }
-
-/* SECTIONS */
 section { padding:80px 24px; }
 .inner { max-width:720px; margin:0 auto; }
 .sec-lbl { font-size:10px; letter-spacing:4px; color:var(--rose); text-align:center; margin-bottom:10px; }
 .sec-ttl { font-family:'Noto Serif JP',serif; font-size:clamp(20px,3.5vw,27px); font-weight:700; color:var(--brown); text-align:center; line-height:1.6; margin-bottom:44px; }
-
-/* CONCERN */
 .concern-sec { background:#fff; }
 .concern-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(190px,1fr)); gap:12px; margin-bottom:28px; }
 .concern-item { background:var(--rose-pale); border-radius:10px; padding:15px 18px; display:flex; align-items:center; gap:10px; font-size:13.5px; }
 .concern-item::before { content:''; display:block; width:7px; height:7px; border-radius:50%; background:var(--rose); flex-shrink:0; }
 .concern-note { text-align:center; font-size:13px; color:var(--muted); background:var(--rose-pale); border-radius:12px; padding:20px 24px; line-height:2.1; }
-
-/* MENU */
 .menu-sec { background:var(--rose-pale); }
 .menu-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:20px; }
 .menu-card { background:#fff; border-radius:16px; padding:32px 28px; border:1px solid var(--rose-light); position:relative; overflow:hidden; }
@@ -63,8 +55,6 @@ section { padding:80px 24px; }
 .menu-tags { display:flex; flex-wrap:wrap; gap:6px; }
 .menu-tags span { background:var(--rose-pale); color:var(--rose-dark); font-size:11px; padding:3px 10px; border-radius:100px; }
 .menu-note { text-align:center; margin-top:28px; font-size:12px; color:var(--muted); line-height:2; }
-
-/* PROFILE */
 .profile-sec { background:#fff; }
 .profile-wrap { display:flex; gap:36px; align-items:flex-start; background:var(--rose-pale); border-radius:20px; padding:40px 36px; }
 @media(max-width:580px){ .profile-wrap{flex-direction:column;align-items:center;text-align:center;} .p-tags{justify-content:center;} }
@@ -74,8 +64,6 @@ section { padding:80px 24px; }
 .p-tags { display:flex; flex-wrap:wrap; gap:6px; margin-bottom:16px; }
 .p-tag { background:#fff; border:1px solid var(--rose-light); color:var(--rose-dark); font-size:11px; padding:3px 12px; border-radius:100px; }
 .p-desc { font-size:13px; color:var(--muted); line-height:2.1; }
-
-/* TESTIMONIALS */
 .testi-sec { background:var(--rose-pale); }
 .testi-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:20px; }
 .testi-card { background:#fff; border-radius:16px; padding:28px 24px; border:1px solid var(--rose-light); }
@@ -85,8 +73,6 @@ section { padding:80px 24px; }
 .testi-av { width:36px; height:36px; border-radius:50%; background:var(--rose-pale); display:flex; align-items:center; justify-content:center; font-size:10px; color:var(--rose); flex-shrink:0; }
 .testi-stars { color:var(--rose); font-size:11px; margin-bottom:2px; }
 .testi-who { font-size:11px; color:var(--muted); }
-
-/* LINE */
 .line-sec { background:#fff; }
 .line-card { background:linear-gradient(135deg,#06c755 0%,#04a344 100%); border-radius:20px; padding:48px 40px; text-align:center; color:#fff; }
 .line-ttl { font-family:'Noto Serif JP',serif; font-size:22px; font-weight:700; margin-bottom:12px; }
@@ -95,26 +81,19 @@ section { padding:80px 24px; }
 .line-chip { background:rgba(255,255,255,.2); border:1px solid rgba(255,255,255,.4); font-size:12px; padding:6px 16px; border-radius:100px; }
 .btn-line { display:inline-block; background:#fff; color:#06c755; font-size:15px; font-weight:700; padding:16px 44px; border-radius:100px; text-decoration:none; transition:transform .2s; }
 .btn-line:hover { transform:translateY(-2px); }
-
-/* CTA */
 .cta-sec { background:var(--rose); padding:80px 24px; text-align:center; }
 .cta-ttl { font-family:'Noto Serif JP',serif; font-size:clamp(22px,4vw,32px); font-weight:700; color:#fff; line-height:1.6; margin-bottom:12px; }
 .cta-sub { font-size:13px; color:rgba(255,255,255,.8); margin-bottom:32px; line-height:2; }
 .btn-white { display:inline-block; background:#fff; color:var(--rose-dark); font-size:15px; font-weight:500; padding:18px 52px; border-radius:100px; text-decoration:none; letter-spacing:1px; box-shadow:0 8px 28px rgba(0,0,0,.12); transition:transform .2s; }
 .btn-white:hover { transform:translateY(-2px); }
 .cta-period { font-size:11px; color:rgba(255,255,255,.6); margin-top:20px; }
-
-/* FOOTER */
 footer { background:var(--brown); color:rgba(255,255,255,.55); text-align:center; padding:36px 24px; font-size:11.5px; line-height:2; }
 footer strong { color:rgba(255,255,255,.85); display:block; margin-bottom:4px; font-size:13px; }
-
-/* FADE */
 .fade { opacity:0; transform:translateY(20px); transition:opacity .7s ease,transform .7s ease; }
 .fade.in { opacity:1; transform:none; }
 </style>
 </head>
 <body>
-
 <section class="hero">
   <div class="deco a"></div>
   <div class="deco b"></div>
@@ -122,21 +101,17 @@ footer strong { color:rgba(255,255,255,.85); display:block; margin-bottom:4px; f
     <span class="badge">はじめてでも安心</span>
     <p class="eyebrow">マッサージと鍼灸</p>
     <h1 class="hero-title">4か月に一度、<br>わたしを整える日。</h1>
-    <p class="hero-tagline">
-      季節の変わり目に疲れた心も体もリフレッシュ。<br>
-      国家資格を持つ施術師が、あなたに合わせてアプローチします。
-    </p>
+    <p class="hero-tagline">季節の変わり目に疲れた心も体もリフレッシュ。<br>国家資格を持つ施術師が、あなたに合わせてアプローチします。</p>
     <div class="date-card">
       <p class="date-lbl">NEXT EVENT</p>
-      <p class="date-main">2026年 9月13日（日）</p>
+      <p class="date-main">2027年 1月10日（日）</p>
       <p class="date-time">10:00 — 18:30</p>
-      <p class="date-next">次回は1月開催予定</p>
+      <p class="date-next">次回開催は決まり次第お知らせします</p>
     </div>
     <br>
     <a href="https://lin.ee/qrzcFdL" target="_blank" class="btn-rose">いますぐ申し込む</a>
   </div>
 </section>
-
 <section class="concern-sec">
   <div class="inner fade">
     <p class="sec-lbl">FOR YOU</p>
@@ -149,13 +124,9 @@ footer strong { color:rgba(255,255,255,.85); display:block; margin-bottom:4px; f
       <div class="concern-item">更年期の不調を感じている</div>
       <div class="concern-item">とにかくリラックスしたい</div>
     </div>
-    <p class="concern-note">
-      「なんとなく重い」「ずっとしんどい」そのまま放っておかないで。<br>
-      お気軽にご相談ください。
-    </p>
+    <p class="concern-note">「なんとなく重い」「ずっとしんどい」そのまま放っておかないで。<br>お気軽にご相談ください。</p>
   </div>
 </section>
-
 <section class="menu-sec">
   <div class="inner fade">
     <p class="sec-lbl">MENU</p>
@@ -166,44 +137,33 @@ footer strong { color:rgba(255,255,255,.85); display:block; margin-bottom:4px; f
         <h3 class="menu-name">全身マッサージ</h3>
         <p class="menu-price">60分 9,000円 / 90分 11,500円</p>
         <p class="menu-desc">スポーツマッサージをベースに、筋肉の深いコリまで丁寧にアプローチします。お体の重だるさや緊張をしっかりと取り除きます。</p>
-        <div class="menu-tags">
-          <span>肩こり</span><span>腰痛</span><span>疲労回復</span><span>全身ケア</span>
-        </div>
+        <div class="menu-tags"><span>肩こり</span><span>腰痛</span><span>疲労回復</span><span>全身ケア</span></div>
       </div>
       <div class="menu-card">
         <span class="menu-icon">✨</span>
         <h3 class="menu-name">全身調整 鍼灸</h3>
         <p class="menu-price">60分 11,500円 / 90分 14,500円</p>
         <p class="menu-desc">マッサージと鍼灸を組み合わせて施術します。鍼と灸の刺激で自然治癒力を高め、体の内側から不調を整えます。慢性的な痛みや自律神経の乱れに効果的です。</p>
-        <div class="menu-tags">
-          <span>神経痛</span><span>更年期</span><span>自律神経</span><span>慢性痛</span>
-        </div>
+        <div class="menu-tags"><span>神経痛</span><span>更年期</span><span>自律神経</span><span>慢性痛</span></div>
       </div>
       <div class="menu-card">
         <span class="menu-icon">👁️</span>
         <h3 class="menu-name">【オプション】眼精疲労ケア</h3>
         <p class="menu-price">+2,000円</p>
         <p class="menu-desc">目周りだけでなく、頭部や首肩のツボを重点的に刺激します。デスクワークによる目の奥の痛みや、かすみ、頭の重さを解消します。</p>
-        <div class="menu-tags">
-          <span>眼精疲労</span><span>スマホ首</span><span>頭痛</span><span>かすみ目</span>
-        </div>
+        <div class="menu-tags"><span>眼精疲労</span><span>スマホ首</span><span>頭痛</span><span>かすみ目</span></div>
       </div>
       <div class="menu-card">
         <span class="menu-icon">👶</span>
         <h3 class="menu-name">赤ちゃんケア</h3>
-        <p class="menu-price">60分 6,000円（カウンセリング込み）</p>
-        <p class="menu-desc">頭のゆがみ・向き癖・発達の不安を根本からサポート。優しい5gタッチで、赤ちゃんの体の緊張をとき、健やかな成長発達をサポートします。ホームケアもお伝えします。</p>
-        <div class="menu-tags">
-          <span>頭のゆがみ</span><span>向き癖</span><span>発達サポート</span>
-        </div>
+        <p class="menu-price">60分 6,000円</p>
+        <p class="menu-desc">頭のゆがみ・向き癖・発達の不安を根本からサポート。優しい5gタッチで、赤ちゃんの体の緊張をとき、健やかな成長発達をサポートします。初回はホームケアなどもお伝えします。</p>
+        <div class="menu-tags"><span>頭のゆがみ</span><span>向き癖</span><span>発達サポート</span></div>
       </div>
     </div>
-    <p class="menu-note">
-      ※当日のお体の状態に合わせて最適な施術をご提案します。<br>詳細は公式LINEをご覧ください。
-    </p>
+    <p class="menu-note">※当日のお体の状態に合わせて最適な施術をご提案します。<br>詳細は公式LINEをご覧ください。</p>
   </div>
 </section>
-
 <section class="profile-sec">
   <div class="inner fade">
     <p class="sec-lbl">THERAPIST</p>
@@ -220,15 +180,11 @@ footer strong { color:rgba(255,255,255,.85); display:block; margin-bottom:4px; f
           <span class="p-tag">あん摩マッサージ指圧師</span>
           <span class="p-tag">柔道整復師</span>
         </div>
-        <p class="p-desc">
-          国家資格を持った施術師なので、安心で的確な施術が受けられます。<br>
-          痛みや動きを丁寧に確認しながら、必要なところにアプローチ。<br>はじめての方も、どうぞお気軽にお越しください。<br>普段は東京と横浜にて施術をしています。
-        </p>
+        <p class="p-desc">国家資格を持った施術師なので、安心で的確な施術が受けられます。<br>痛みや動きを丁寧に確認しながら、必要なところにアプローチ。<br>はじめての方も、どうぞお気軽にお越しください。<br>普段は東京と横浜にて施術をしています。</p>
       </div>
     </div>
   </div>
 </section>
-
 <section class="testi-sec">
   <div class="inner fade">
     <p class="sec-lbl">VOICE</p>
@@ -237,48 +193,26 @@ footer strong { color:rgba(255,255,255,.85); display:block; margin-bottom:4px; f
       <div class="testi-card">
         <div class="testi-q">"</div>
         <p class="testi-txt">長年の肩こりで整体やマッサージを転々としていましたが、こちらで鍼灸を受けてから劇的に楽になりました。痛みの原因をしっかり説明してくれるので安心感が違います。</p>
-        <div class="testi-person">
-          <div class="testi-av">40代</div>
-          <div>
-            <p class="testi-stars">★★★★★</p>
-            <p class="testi-who">40代・女性 / デスクワーク</p>
-          </div>
-        </div>
+        <div class="testi-person"><div class="testi-av">40代</div><div><p class="testi-stars">★★★★★</p><p class="testi-who">40代・女性 / デスクワーク</p></div></div>
       </div>
       <div class="testi-card">
         <div class="testi-q">"</div>
         <p class="testi-txt">更年期の不調で悩んでいたところ友人に勧められました。施術後は体がふわっと軽くなって、夜もよく眠れるように。4か月に一度の習慣にしています。</p>
-        <div class="testi-person">
-          <div class="testi-av">50代</div>
-          <div>
-            <p class="testi-stars">★★★★★</p>
-            <p class="testi-who">50代・女性 / 主婦</p>
-          </div>
-        </div>
+        <div class="testi-person"><div class="testi-av">50代</div><div><p class="testi-stars">★★★★★</p><p class="testi-who">50代・女性 / 主婦</p></div></div>
       </div>
       <div class="testi-card">
         <div class="testi-q">"</div>
         <p class="testi-txt">鍼灸は怖いイメージがあったのですが、初めてでも丁寧に説明してくれてリラックスして受けられました。スマホ首と眼精疲労がすっきりして驚きです。</p>
-        <div class="testi-person">
-          <div class="testi-av">30代</div>
-          <div>
-            <p class="testi-stars">★★★★★</p>
-            <p class="testi-who">30代・女性 / 会社員</p>
-          </div>
-        </div>
+        <div class="testi-person"><div class="testi-av">30代</div><div><p class="testi-stars">★★★★★</p><p class="testi-who">30代・女性 / 会社員</p></div></div>
       </div>
     </div>
   </div>
 </section>
-
 <section class="line-sec">
   <div class="inner fade">
     <div class="line-card">
       <h2 class="line-ttl">公式LINEで詳細をチェック</h2>
-      <p class="line-desc">
-        料金の詳細・当日の持ち物・ご予約方法など<br>
-        すべて公式LINEでご案内しています。
-      </p>
+      <p class="line-desc">料金の詳細・当日の持ち物・ご予約方法など<br>すべて公式LINEでご案内しています。</p>
       <div class="line-chips">
         <span class="line-chip">✓ 料金・メニュー詳細</span>
         <span class="line-chip">✓ 当日の流れ</span>
@@ -289,28 +223,20 @@ footer strong { color:rgba(255,255,255,.85); display:block; margin-bottom:4px; f
     </div>
   </div>
 </section>
-
 <section class="cta-sec" id="cta">
   <h2 class="cta-ttl">4か月に一度、<br>わたしを整える日。</h2>
-  <p class="cta-sub">
-    2026年9月13日（日）10:00〜18:30<br>
-    枠数に限りがあります。お早めにどうぞ。
-  </p>
+  <p class="cta-sub">2027年1月10日（日）10:00〜18:30<br>枠数に限りがあります。お早めにどうぞ。</p>
   <a href="https://lin.ee/o09qySt" target="_blank" class="btn-white">申し込みはLINEから</a>
   <div style="margin-top: 40px; color: #fff;">
     <p class="sec-lbl" style="color: rgba(255,255,255,0.8); margin-bottom: 8px;">ACCESS</p>
     <p style="font-size: 15px; font-weight: 500;">大阪会場：大阪市中央区島町付近</p>
-    <p style="font-size: 12px; color: rgba(255,255,255,0.7); margin-top: 4px;">
-      ※詳細な所在地は、ご予約確定時に個別にお伝えいたします。
-    </p>
+    <p style="font-size: 12px; color: rgba(255,255,255,0.7); margin-top: 4px;">※詳細な所在地は、ご予約確定時に個別にお伝えいたします。</p>
   </div>
-  <p class="cta-period" style="margin-top: 30px;">受付期間：2026年 6月12日（金）〜9月12日（土）</p>
+  <p class="cta-period" style="margin-top: 30px;">受付期間：〜2027年 1月8日（金）</p>
 </section>
-
 <footer>
   <strong>Mgene 2026</strong>
 </footer>
-
 <script>
 const obs = new IntersectionObserver(es => es.forEach(e => { if(e.isIntersecting) e.target.classList.add('in'); }), {threshold:.1});
 document.querySelectorAll('.fade').forEach(el => obs.observe(el));
