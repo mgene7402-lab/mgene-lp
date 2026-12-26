@@ -28,6 +28,8 @@ h1 em { font-style: normal; color: #a9565c; }
 .menu h3 { font-size: 18px; }
 .price { font-size: 18px; font-weight: 700; color: #a9565c; }
 .menu p.desc { font-size: 15px; }
+.tags { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
+.tags span { background: #fff; border: 1px solid #a9565c; color: #8c454b; border-radius: 20px; padding: 0 10px; font-size: 12px; }
 .note { font-size: 14px; color: #565d78; margin-top: 14px; }
 .chips { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; }
 .chips span { background: #fff; border: 1px solid #e3c5c5; border-radius: 20px; padding: 4px 14px; font-size: 15px; }
@@ -65,8 +67,8 @@ footer { background: #2b3350; color: #fff; font-size: 14px; text-align: center; 
 <section class="tint">
   <div class="wrap">
     <h2>メニューと料金</h2>
-    <div class="menu"><h3>全身マッサージ</h3><p class="price">60分 9,000円／90分 11,500円</p><p class="desc">スポーツマッサージをベースに、筋肉の深いコリまで丁寧にアプローチします。</p></div>
-    <div class="menu"><h3>全身調整 鍼灸</h3><p class="price">60分 11,500円／90分 14,500円</p><p class="desc">マッサージと鍼灸を組み合わせて施術します。</p></div>
+    <div class="menu"><h3>全身マッサージ</h3><p class="price">60分 9,000円／90分 11,500円</p><p class="desc">スポーツマッサージをベースに、筋肉の深いコリまで丁寧にアプローチします。</p><div class="tags"><span>鍼が苦手な方</span><span>はじめての方</span></div></div>
+    <div class="menu"><h3>全身調整 鍼灸</h3><p class="price">60分 11,500円／90分 14,500円</p><p class="desc">マッサージと鍼灸を組み合わせて施術します。</p><div class="tags"><span>しっかり整えたい方</span><span>じっくりみてほしい方</span></div></div>
     <div class="menu"><h3>【オプション】眼精疲労ケア</h3><p class="price">＋2,000円</p><p class="desc">目の周りに加え、頭や首肩のツボを刺激します。</p></div>
     <div class="menu"><h3>赤ちゃんケア</h3><p class="price">60分 6,000円</p><p class="desc">頭のかたち・向き癖などが気になる赤ちゃんへ。やさしいタッチで行い、初回はホームケアもお伝えします。</p></div>
     <p class="note">※料金は大阪出張の料金です。当日のお体の状態に合わせて施術をご提案します。</p>
